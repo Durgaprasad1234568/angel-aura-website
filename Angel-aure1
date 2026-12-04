@@ -126,32 +126,6 @@ Your enquiry is not a confirmed booking.
 <a href="mailto:angelaura0987@gmail.com">Contact Us</a>
 </footer>
 
-<script>
-document.getElementById("bookingForm")
-.addEventListener("submit",function(e){
- e.preventDefault();
- const f=new FormData(this);
- if(Number(f.get("age"))<18){
-  alert("You must be 18 or older.");
-  return;
- }
- const body=[
- "Angel Aura Booking Enquiry",
- "",
- "Name: "+f.get("name"),
- "Age: "+f.get("age"),
- "Phone: "+f.get("phone"),
- "Date: "+f.get("date"),
- "Time: "+f.get("time"),
- "Enquiry: "+f.get("type"),
- "Message: "+f.get("message")
- ].join("\n");
- const url="mailto:angelaura0987@gmail.com?subject="
- +encodeURIComponent("New Angel Aura Enquiry")
- +"&body="+encodeURIComponent(body);
- window.location.href=url;
-});
-</script>
 
 </body>
 </html>
