@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Angel Aura | Companionship</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#100d18;
+ color:white;
+ text-align:center;
+}
+header{
+ padding:25px;
+ background:#21152d;
+}
+.logo{
+ color:#e8c58b;
+ font-size:32px;
+ font-weight:bold;
+ letter-spacing:2px;
+}
+.hero{padding:75px 20px}
+h1{font-size:38px;color:#e8c58b}
+p{line-height:1.8;color:#ddd}
+.btn{
+ display:inline-block;
+ background:#d9b477;
+ color:#17111c;
+ padding:14px 25px;
+ border-radius:8px;
+ text-decoration:none;
+ font-weight:bold;
+ margin:10px;
+}
+section{padding:35px 20px}
+.card{
+ background:#211a2a;
+ padding:25px;
+ margin:15px auto;
+ max-width:500px;
+ border-radius:12px;
+}
+h2{color:#e8c58b}
+footer{
+ padding:25px;
+ background:#21152d;
+ color:#ccc;
+ font-size:13px;
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">ANGEL AURA</div>
+<p>Premium Companionship | Visakhapatnam</p>
+</header>
+
+<div class="hero">
+<h1>Welcome to Angel Aura</h1>
+<p>
+A premium companionship and social booking
+experience in Visakhapatnam.
+</p>
+<a class="btn" href="#booking">Enquire Now</a>
+</div>
+
+<section>
+<div class="card">
+<h2>About Us</h2>
+<p>
+Angel Aura offers a professional platform
+for arranging respectful social companionship
+and conversation.
+</p>
+</div>
+
+<div class="card">
+<h2>Our Promise</h2>
+<p>
+Privacy, mutual respect, clear communication
+and personal safety are our priorities.
+</p>
+</div>
+
+<div class="card" id="booking">
+<h2>Booking Enquiries</h2>
+<p>
+For availability and enquiries, contact us
+through email.
+</p>
+<a class="btn"
+href="mailto:angelaura0987@gmail.com?subject=Angel%20Aura%20Enquiry">
+Send Email
+</a>
+</div>
+</section>
+
+<footer>
+<p>Angel Aura | Visakhapatnam, India</p>
+<p>18+ only. All interactions must be lawful,
+consensual and respectful.</p>
+<p>© 2026 Angel Aura. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
