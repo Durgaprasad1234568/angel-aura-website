@@ -3,110 +3,155 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Angel Aura | Companionship</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Angel Aura | Visakhapatnam</title>
 <style>
 *{box-sizing:border-box}
 body{
- margin:0;
+ margin:0;background:#100d18;color:white;
  font-family:Arial,sans-serif;
- background:#100d18;
- color:white;
- text-align:center;
 }
-header{
- padding:25px;
- background:#21152d;
-}
-.logo{
- color:#e8c58b;
- font-size:32px;
- font-weight:bold;
- letter-spacing:2px;
-}
-.hero{padding:75px 20px}
-h1{font-size:38px;color:#e8c58b}
-p{line-height:1.8;color:#ddd}
-.btn{
- display:inline-block;
- background:#d9b477;
- color:#17111c;
- padding:14px 25px;
- border-radius:8px;
- text-decoration:none;
- font-weight:bold;
- margin:10px;
-}
-section{padding:35px 20px}
+header{text-align:center;padding:28px;background:#21152d}
+.logo{font-size:32px;font-weight:bold;color:#e8c58b;letter-spacing:3px}
+header p{color:#ddd}
+.hero{text-align:center;padding:55px 18px}
+h1,h2{color:#e8c58b}
+h1{font-size:36px}
+.hero p{line-height:1.7;color:#ddd}
 .card{
- background:#211a2a;
- padding:25px;
- margin:15px auto;
- max-width:500px;
- border-radius:12px;
+ max-width:520px;margin:20px auto;
+ background:#211a2a;padding:24px;
+ border-radius:14px;
 }
-h2{color:#e8c58b}
-footer{
- padding:25px;
- background:#21152d;
- color:#ccc;
- font-size:13px;
+label{display:block;margin:17px 0 7px}
+input,select,textarea{
+ width:100%;padding:13px;border:1px solid #b99a69;
+ border-radius:7px;background:#fff;color:#222;
+ font-size:16px;
 }
+textarea{min-height:95px}
+.check{display:flex;gap:10px;align-items:flex-start;line-height:1.5}
+.check input{width:auto;margin-top:4px}
+button{
+ width:100%;padding:15px;margin-top:20px;
+ background:#d9b477;color:#17111c;
+ border:0;border-radius:8px;font-weight:bold;font-size:17px;
+}
+.note{font-size:13px;color:#ccc;line-height:1.6}
+footer{text-align:center;background:#21152d;padding:25px;color:#ccc}
+a{color:#e8c58b}
 </style>
 </head>
 <body>
 
 <header>
 <div class="logo">ANGEL AURA</div>
-<p>Premium Companionship | Visakhapatnam</p>
+<p>Premium Social Companionship</p>
+<p>Visakhapatnam, India</p>
 </header>
 
 <div class="hero">
 <h1>Welcome to Angel Aura</h1>
-<p>
-A premium companionship and social booking
-experience in Visakhapatnam.
-</p>
-<a class="btn" href="#booking">Enquire Now</a>
+<p>Discover a premium, respectful and private
+social companionship enquiry experience.</p>
 </div>
 
-<section>
-<div class="card">
-<h2>About Us</h2>
-<p>
-Angel Aura offers a professional platform
-for arranging respectful social companionship
-and conversation.
-</p>
-</div>
+<section class="card">
+<h2>Booking Enquiry</h2>
+<p>Please complete the form to send your enquiry.</p>
 
-<div class="card">
-<h2>Our Promise</h2>
-<p>
-Privacy, mutual respect, clear communication
-and personal safety are our priorities.
-</p>
-</div>
+<form id="bookingForm">
 
-<div class="card" id="booking">
-<h2>Booking Enquiries</h2>
-<p>
-For availability and enquiries, contact us
-through email.
+<label>Full Name *</label>
+<input name="name" required placeholder="Enter your name">
+
+<label>Age *</label>
+<input type="number" name="age" required min="18" max="100"
+placeholder="Your age">
+
+<label>Mobile Number *</label>
+<input type="tel" name="phone" required
+placeholder="Enter mobile number">
+
+<label>Preferred Date *</label>
+<input type="date" name="date" required>
+
+<label>Preferred Time *</label>
+<select name="time" required>
+<option value="">Select time</option>
+<option>Morning</option>
+<option>Afternoon</option>
+<option>Evening</option>
+</select>
+
+<label>Enquiry Type *</label>
+<select name="type" required>
+<option value="">Choose an option</option>
+<option>Social conversation</option>
+<option>Public event companionship</option>
+<option>Dining companionship</option>
+<option>General enquiry</option>
+</select>
+
+<label>Additional Message</label>
+<textarea name="message"
+placeholder="Write your enquiry here"></textarea>
+
+<label class="check">
+<input type="checkbox" required>
+<span>I confirm that I am 18 years or older.</span>
+</label>
+
+<label class="check">
+<input type="checkbox" required>
+<span>I agree to respectful, lawful and consensual
+non-sexual companionship arrangements.</span>
+</label>
+
+<button type="submit">Send Booking Enquiry</button>
+</form>
+
+<p class="note">
+Your email application will open with your enquiry
+details. Please review and send the email.
+Your enquiry is not a confirmed booking.
 </p>
-<a class="btn"
-href="mailto:angelaura0987@gmail.com?subject=Angel%20Aura%20Enquiry">
-Send Email
-</a>
-</div>
 </section>
 
 <footer>
-<p>Angel Aura | Visakhapatnam, India</p>
-<p>18+ only. All interactions must be lawful,
-consensual and respectful.</p>
-<p>© 2026 Angel Aura. All rights reserved.</p>
+<p>ANGEL AURA</p>
+<p>Visakhapatnam, India</p>
+<p>18+ only | Privacy | Respect | Safety</p>
+<p>© 2026 Angel Aura</p>
+<a href="mailto:angelaura0987@gmail.com">Contact Us</a>
 </footer>
+
+<script>
+document.getElementById("bookingForm")
+.addEventListener("submit",function(e){
+ e.preventDefault();
+ const f=new FormData(this);
+ if(Number(f.get("age"))<18){
+  alert("You must be 18 or older.");
+  return;
+ }
+ const body=[
+ "Angel Aura Booking Enquiry",
+ "",
+ "Name: "+f.get("name"),
+ "Age: "+f.get("age"),
+ "Phone: "+f.get("phone"),
+ "Date: "+f.get("date"),
+ "Time: "+f.get("time"),
+ "Enquiry: "+f.get("type"),
+ "Message: "+f.get("message")
+ ].join("\n");
+ const url="mailto:angelaura0987@gmail.com?subject="
+ +encodeURIComponent("New Angel Aura Enquiry")
+ +"&body="+encodeURIComponent(body);
+ window.location.href=url;
+});
+</script>
 
 </body>
 </html>
